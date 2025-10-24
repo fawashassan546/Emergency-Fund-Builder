@@ -1,0 +1,11 @@
+[project]
+name = "fund-builder"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.emergency]
+path = "contracts/emergency.clar"
+depends_on = []
